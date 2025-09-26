@@ -1,0 +1,5 @@
+# JS artifacts
+node_modules
+
+# misc unwanted files
+.DS_Store

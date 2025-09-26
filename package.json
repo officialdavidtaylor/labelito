@@ -1,0 +1,12 @@
+{
+  "name": "labelito",
+  "version": "0.0.1",
+  "description": "A digital Rube Goldberg machine for labeling my leftover food.",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "@officialdavidtaylor",
+  "license": "ISC",
+  "packageManager": "pnpm@10.17.1"
+}
